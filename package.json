@@ -1,0 +1,1 @@
+{"name":"utilvexa-launch-checker-mcp","version":"0.1.0","description":"Free MCP server: check what your AI-built app tells strangers (headers, cookies, CORS, source maps). No sensitive-path probing.","type":"module","bin":{"utilvexa-launch-checker-mcp":"server.mjs"},"license":"MIT","engines":{"node":">=18"}}
