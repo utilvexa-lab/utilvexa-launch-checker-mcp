@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.utilvexa-lab/utilvexa-launch-checker",
+  "title": "Utilvexa Launch Checker",
+  "description": "Free public-surface launch check for AI-built apps: headers, cookies, CORS, source maps.",
+  "version": "0.1.0",
+  "websiteUrl": "https://launch.utilvexa.com/lab-ai-built-public-surface-checker.html",
+  "repository": {
+    "url": "https://github.com/utilvexa-lab/utilvexa-launch-checker-mcp",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "oci",
+      "identifier": "ghcr.io/utilvexa-lab/utilvexa-launch-checker-mcp:0.1.0",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
