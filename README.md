@@ -23,6 +23,8 @@ Free public-surface check only: response headers and snippets you paste. It neve
 
 Download https://launch.utilvexa.com/mcp/utilvexa-launch-checker-mcp.zip, unzip, then run `node server.mjs` (Node >= 18, zero dependencies).
 
+Also listed on Glama: https://glama.ai/mcp/servers/utilvexa-lab/utilvexa-launch-checker-mcp
+
 ## Tools
 
 - `check_public_surface(headers, source?)` — score pasted headers + optional source snippet.
@@ -32,8 +34,9 @@ Example result: score, blockers, warnings, findings with fixes, verdict, next st
 
 ## More
 
-- Free Launch Lab (19 browser checkers): https://launch.utilvexa.com/lab
-- Free public-surface checker in the browser: https://launch.utilvexa.com/lab-ai-built-public-surface-checker.html
-- $49 AI-Built App Launch Check (human-reviewed, live URL, auth/RLS/billing): https://launch.utilvexa.com/app-check.html
+- Free checker in the browser (no install): https://launch.utilvexa.com/lab-ai-built-public-surface-checker.html
+- Free Launch Lab (21 browser checkers): https://launch.utilvexa.com/lab
+- Public results ledger (real numbers, including zeros): https://launch.utilvexa.com/lab-results
+- $49 AI-Built App Launch Check (human-reviewed, live URL, auth/RLS/billing — the parts this free tool cannot see): https://launch.utilvexa.com/app-check.html
 
-Disclosure: this is our own free tool; the paid check above is our product. MIT licensed.
+Disclosure: this is our own free tool; the paid check above is our product. The free checker never probes sensitive paths — that is part of the paid human-reviewed scope, not the free tier. MIT licensed.
